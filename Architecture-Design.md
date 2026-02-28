@@ -1,0 +1,1 @@
+The following page showcases the architecture chosen to develop the Ticket Reservation Application.
