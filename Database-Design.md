@@ -1,0 +1,1 @@
+The following page justifies and outlines the database design for the Cloud-based Ticket Reservation Application.
